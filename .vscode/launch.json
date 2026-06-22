@@ -9,9 +9,9 @@
             "type": "cppdbg",
             "request": "launch",
             "args": [],
-            "stopAtEntry": true,
+            "stopAtEntry": false,
             "environment": [],
-            "externalConsole": true,
+            "externalConsole": false,
             "MIMode": "gdb",
             "preLaunchTask": "Build example_app",
             "setupCommands": [
@@ -49,8 +49,8 @@
                 }
             ],
             "linux": {
-                "cwd": "${workspaceFolder}/contrib/ports/unix/check/build",
-                "program": "${workspaceFolder}/contrib/ports/unix/check/build/lwip_unittests",
+                "cwd": "${workspaceFolder}/contrib/ports/unix/check",
+                "program": "${workspaceFolder}/contrib/ports/unix/check/lwip_unittests",
             },
             "windows": {
                 "cwd": "${workspaceFolder}/contrib/ports/win32/check/build",

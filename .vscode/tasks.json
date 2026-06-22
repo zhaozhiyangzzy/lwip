@@ -23,7 +23,7 @@
             "group": "build",
             "linux": {
                 "options": {
-                    "cwd": "${workspaceFolder}/contrib/ports/unix/check/build"
+                    "cwd": "${workspaceFolder}/contrib/ports/unix/check"
                 },
             },
             "windows": {
@@ -31,7 +31,7 @@
                     "cwd": "${workspaceFolder}/contrib/ports/win32/check/build"
                 },
             },
-            "command": "cmake --build ."
+            "command": "make clean && make"
         },
         {
             "label": "Configure example_app",
