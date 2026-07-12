@@ -148,6 +148,7 @@ START_TEST(test_ip4_frag)
 
   linkoutput_ctr = 0;
   linkoutput_byte_ctr = 0;
+  printf("temp_debug_zzy, now in test_ip4_frag\n");
 
   /* Verify that 8000 byte payload is split into six packets */
   fail_unless(data != NULL);

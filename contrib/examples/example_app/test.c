@@ -345,9 +345,14 @@ test_netif_init(void)
 
 #if USE_ETHERNET
 #if LWIP_IPV4
+/*
   ip4_addr_set_zero(&gw);
   ip4_addr_set_zero(&ipaddr);
   ip4_addr_set_zero(&netmask);
+*/
+  IP4_ADDR(&ipaddr,192,168,200,2);
+  IP4_ADDR(&netmask,255,255,255,0);
+  IP4_ADDR(&gw,192,168,200,1);
 #if USE_ETHERNET_TCPIP
 #if USE_DHCP
   printf("Starting lwIP, local interface IP is dhcp-enabled\n");
